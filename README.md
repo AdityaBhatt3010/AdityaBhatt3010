@@ -26,11 +26,11 @@
 * **Cloud Security Engineer - I | Insight** *(July 2026 – Present)*  
   Supporting enterprise security operations for an international client across IAM, anti-malware, email security, secure web workspace technologies and Zscaler. Investigating security tickets, troubleshooting access and connectivity issues, managing workflows through ServiceNow and supporting security controls aligned with Zero Trust principles.
 
+* **Red Team Associate (Former VAPT Analyst Intern) | VulnOS – WebFreakz Digitech** *(July 2025 – April 2026)*  
+  Conducted penetration testing across simulated real-world environments, identifying and exploiting vulnerabilities in web applications and infrastructure. Performed VAPT, analyzed misconfigurations and CVEs, documented findings and recommended remediation measures to strengthen platform security.
+
 * **Summer Intern | Ernst & Young (EY)** *(May 2025 – July 2025)*  
   Designed GRC-Forge, a Dockerized compliance automation system for frameworks such as ISO 27001, SOC 2, HIPAA and GDPR. Developed a modular multi-stage pipeline to extract and analyze policy documentation, evaluate compliance alignment and generate actionable audit insights.
-
-* **Penetration Tester | VulnOS – WebFreakz Digitech** *(July 2025 – September 2025)*  
-  Conducted penetration testing across simulated real-world environments, identifying and exploiting vulnerabilities in web applications and infrastructure. Performed VAPT, analyzed misconfigurations and CVEs, documented findings and recommended remediation measures to strengthen platform security.
 
 * **Security Analyst Intern | Conversia-AI** *(January 2025 – April 2025)*  
   Conducted VAPT across internal and client systems, performed manual security assessments, implemented IAM controls and strengthened AWS IAM security policies. Collaborated with DevOps teams to investigate incidents, mitigate vulnerabilities and improve overall security posture.
@@ -56,7 +56,7 @@
   * Research Paper: *“Refining ISO/IEC 27001 for AI Security”* - **Springer (LNEE Series)**, presented at **ReDCySec-2025**
   * Book Chapter: *“Robotics and Cybersecurity Fundamentals”* - **CRC Press, Taylor & Francis** *(Scopus-Indexed)* - Dec 2025
   * Book Chapter Accepted: *“Hacking Generative Artificial Intelligence”* - **Bentham Publications** - Oct 2025
-  * Book Chapter Accepted: *“IoT Security Challenges and Quantum Resistant Approaches”* - **Bentham Publications** - Jan 2026
+  * Book Chapter Accepted: *“IoT Security Challenges and Quantum Resistant Approaches: A Multi-Layered Review”* - **Bentham Publications** - Jan 2026
 
 * **✍️ Cybersecurity Writer (Medium)**  
   Published cybersecurity research and technical writeups across **12+ Medium publications**, including **InfoSec WriteUps**, covering **VAPT, bug hunting, cryptography, and practical security research**.
@@ -81,7 +81,7 @@
 
 ---
 
-## 📜 Trainings
+## 📜 Additional Trainings
 
 * **Cisco NetAcad:** CCNA v7
 * **Microsoft Learn:** SC-200, Linux Shell, GitHub
@@ -101,6 +101,26 @@
 ![Wireshark](https://img.shields.io/badge/Wireshark-%231679A7.svg?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-%23FF6633.svg?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-%23009689.svg?style=for-the-badge&logo=nmap&logoColor=white)<br/>
+
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-%230078D4.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-%230078D4.svg?style=for-the-badge&logo=microsoftentra&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-%237B42BC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-257bd6?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) <br/>
+
+![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) <br/>
+
+![Microsoft Exchange](https://img.shields.io/badge/Microsoft%20Exchange-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)
+![SailPoint](https://img.shields.io/badge/SailPoint-00A3E0?style=for-the-badge&logo=sailpoint&logoColor=white)
+![AWS IAM](https://img.shields.io/badge/AWS%20IAM-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Identity and Access Management](https://img.shields.io/badge/Identity%20%26%20Access%20Management-4051B5?style=for-the-badge&logo=auth0&logoColor=white)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-293E40?style=for-the-badge&logo=servicenow&logoColor=white)
+![Microsoft Intune](https://img.shields.io/badge/Microsoft%20Intune-0078D4?style=for-the-badge&logo=microsoftintune&logoColor=white) <br/>
 
 ![Windows Server](https://img.shields.io/badge/Windows%20Server-%230078D4.svg?style=for-the-badge&logo=windows&logoColor=white)
 ![PowerShell Remoting](https://img.shields.io/badge/PowerShell%20Remoting-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
@@ -123,20 +143,6 @@
 ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white)
 ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) <br/>
-
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-%230078D4.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Azure Active Directory](https://img.shields.io/badge/Azure%20Active%20Directory-%230078D4.svg?style=for-the-badge&logo=microsoftentra&logoColor=white)
-![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-%230078D4.svg?style=for-the-badge&logo=microsoftentra&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-%230078D4.svg?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-%237B42BC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-257bd6?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) <br/>
 
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-%23607078.svg?style=for-the-badge&logo=vmware&logoColor=white)
